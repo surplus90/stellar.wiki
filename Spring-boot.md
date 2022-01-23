@@ -13,4 +13,4 @@ I added dependencies
 - Validation
 
 # History
-[220123](https://github.com/surplus90/stellar/wiki/Spring-boot)
+[220123](https://github.com/surplus90/stellar/wiki/220123)
